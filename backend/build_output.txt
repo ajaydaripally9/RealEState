@@ -1,0 +1,591 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.realestate:backend >-----------------------
+[INFO] Building backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 20 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[35,95] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[38,21] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[39,21] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[40,21] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[41,21] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[22,41] cannot find symbol
+  symbol:   method setUsername(java.lang.String)
+  location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[23,41] cannot find symbol
+  symbol:   method setEmail(java.lang.String)
+  location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[24,41] cannot find symbol
+  symbol:   method setPassword(java.lang.String)
+  location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[25,41] cannot find symbol
+  symbol:   method setRole(java.lang.String)
+  location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[31,35] cannot find symbol
+  symbol:   method setTitle(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[32,35] cannot find symbol
+  symbol:   method setDescription(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[33,35] cannot find symbol
+  symbol:   method setPrice(double)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[34,35] cannot find symbol
+  symbol:   method setLocation(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[35,35] cannot find symbol
+  symbol:   method setCity(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[36,35] cannot find symbol
+  symbol:   method setLocality(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[37,35] cannot find symbol
+  symbol:   method setLatitude(double)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[38,35] cannot find symbol
+  symbol:   method setLongitude(double)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[39,35] cannot find symbol
+  symbol:   method setArea(double)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[40,35] cannot find symbol
+  symbol:   method setPricePerSqft(double)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[41,35] cannot find symbol
+  symbol:   method setBedrooms(int)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[42,35] cannot find symbol
+  symbol:   method setBathrooms(int)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[43,35] cannot find symbol
+  symbol:   method setParking(int)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[44,35] cannot find symbol
+  symbol:   method setBalconies(int)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[45,35] cannot find symbol
+  symbol:   method setImageUrl(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[46,35] cannot find symbol
+  symbol:   method setImages(java.util.List<java.lang.String>)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[47,35] cannot find symbol
+  symbol:   method setAmenities(java.util.List<java.lang.String>)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[48,35] cannot find symbol
+  symbol:   method setType(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[49,35] cannot find symbol
+  symbol:   method setPurpose(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[50,35] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[51,35] cannot find symbol
+  symbol:   method setPostedBy(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[52,35] cannot find symbol
+  symbol:   method setConstructionStatus(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[53,35] cannot find symbol
+  symbol:   method setFacing(java.lang.String)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[54,35] cannot find symbol
+  symbol:   method setTotalFloors(int)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[55,35] cannot find symbol
+  symbol:   method setIsVerified(boolean)
+  location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[58,35] cannot find symbol
+  symbol:   method setTitle(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[59,35] cannot find symbol
+  symbol:   method setDescription(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[60,35] cannot find symbol
+  symbol:   method setPrice(double)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[61,35] cannot find symbol
+  symbol:   method setLocation(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[62,35] cannot find symbol
+  symbol:   method setCity(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[63,35] cannot find symbol
+  symbol:   method setLocality(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[64,35] cannot find symbol
+  symbol:   method setLatitude(double)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[65,35] cannot find symbol
+  symbol:   method setLongitude(double)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[66,35] cannot find symbol
+  symbol:   method setArea(double)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[67,35] cannot find symbol
+  symbol:   method setPricePerSqft(double)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[68,35] cannot find symbol
+  symbol:   method setBedrooms(int)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[69,35] cannot find symbol
+  symbol:   method setBathrooms(int)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[70,35] cannot find symbol
+  symbol:   method setParking(int)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[71,35] cannot find symbol
+  symbol:   method setBalconies(int)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[72,35] cannot find symbol
+  symbol:   method setImageUrl(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[73,35] cannot find symbol
+  symbol:   method setAmenities(java.util.List<java.lang.String>)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[74,35] cannot find symbol
+  symbol:   method setType(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[75,35] cannot find symbol
+  symbol:   method setPurpose(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[76,35] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[77,35] cannot find symbol
+  symbol:   method setPostedBy(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[78,35] cannot find symbol
+  symbol:   method setConstructionStatus(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[79,35] cannot find symbol
+  symbol:   method setFacing(java.lang.String)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[80,35] cannot find symbol
+  symbol:   method setIsVerified(boolean)
+  location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[83,35] cannot find symbol
+  symbol:   method setTitle(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[84,35] cannot find symbol
+  symbol:   method setDescription(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[85,35] cannot find symbol
+  symbol:   method setPrice(double)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[86,35] cannot find symbol
+  symbol:   method setLocation(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[87,35] cannot find symbol
+  symbol:   method setCity(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[88,35] cannot find symbol
+  symbol:   method setLocality(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[89,35] cannot find symbol
+  symbol:   method setLatitude(double)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[90,35] cannot find symbol
+  symbol:   method setLongitude(double)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[91,35] cannot find symbol
+  symbol:   method setArea(double)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[92,35] cannot find symbol
+  symbol:   method setPricePerSqft(double)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[93,35] cannot find symbol
+  symbol:   method setBedrooms(int)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[94,35] cannot find symbol
+  symbol:   method setBathrooms(int)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[95,35] cannot find symbol
+  symbol:   method setParking(int)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[96,35] cannot find symbol
+  symbol:   method setBalconies(int)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[97,35] cannot find symbol
+  symbol:   method setImageUrl(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[98,35] cannot find symbol
+  symbol:   method setAmenities(java.util.List<java.lang.String>)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[99,35] cannot find symbol
+  symbol:   method setType(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[100,35] cannot find symbol
+  symbol:   method setPurpose(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[101,35] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[102,35] cannot find symbol
+  symbol:   method setPostedBy(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[103,35] cannot find symbol
+  symbol:   method setConstructionStatus(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[104,35] cannot find symbol
+  symbol:   method setFacing(java.lang.String)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[105,35] cannot find symbol
+  symbol:   method setTotalFloors(int)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[106,35] cannot find symbol
+  symbol:   method setFloorNumber(int)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[107,35] cannot find symbol
+  symbol:   method setIsVerified(boolean)
+  location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[36,47] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[39,44] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[43,45] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[51,69] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginRequest of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[51,94] cannot find symbol
+  symbol:   method getPassword()
+  location: variable loginRequest of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[40,33] cannot find symbol
+  symbol:   method getDescription()
+  location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[41,34] cannot find symbol
+  symbol:   method getTitle()
+  location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[48,29] cannot find symbol
+  symbol:   method getType()
+  location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[48,70] cannot find symbol
+  symbol:   method getType()
+  location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[61,29] cannot find symbol
+  symbol:   method getType()
+  location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[72,29] cannot find symbol
+  symbol:   method getType()
+  location: variable p of type com.realestate.backend.entity.Property
+[INFO] 93 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.780 s
+[INFO] Finished at: 2026-03-18T10:52:01+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[35,95] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[38,21] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[39,21] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[40,21] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/security/UserDetailsImpl.java:[41,21] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[22,41] cannot find symbol
+[ERROR]   symbol:   method setUsername(java.lang.String)
+[ERROR]   location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[23,41] cannot find symbol
+[ERROR]   symbol:   method setEmail(java.lang.String)
+[ERROR]   location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[24,41] cannot find symbol
+[ERROR]   symbol:   method setPassword(java.lang.String)
+[ERROR]   location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[25,41] cannot find symbol
+[ERROR]   symbol:   method setRole(java.lang.String)
+[ERROR]   location: variable demoUser of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[31,35] cannot find symbol
+[ERROR]   symbol:   method setTitle(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[32,35] cannot find symbol
+[ERROR]   symbol:   method setDescription(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[33,35] cannot find symbol
+[ERROR]   symbol:   method setPrice(double)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[34,35] cannot find symbol
+[ERROR]   symbol:   method setLocation(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[35,35] cannot find symbol
+[ERROR]   symbol:   method setCity(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[36,35] cannot find symbol
+[ERROR]   symbol:   method setLocality(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[37,35] cannot find symbol
+[ERROR]   symbol:   method setLatitude(double)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[38,35] cannot find symbol
+[ERROR]   symbol:   method setLongitude(double)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[39,35] cannot find symbol
+[ERROR]   symbol:   method setArea(double)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[40,35] cannot find symbol
+[ERROR]   symbol:   method setPricePerSqft(double)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[41,35] cannot find symbol
+[ERROR]   symbol:   method setBedrooms(int)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[42,35] cannot find symbol
+[ERROR]   symbol:   method setBathrooms(int)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[43,35] cannot find symbol
+[ERROR]   symbol:   method setParking(int)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[44,35] cannot find symbol
+[ERROR]   symbol:   method setBalconies(int)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[45,35] cannot find symbol
+[ERROR]   symbol:   method setImageUrl(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[46,35] cannot find symbol
+[ERROR]   symbol:   method setImages(java.util.List<java.lang.String>)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[47,35] cannot find symbol
+[ERROR]   symbol:   method setAmenities(java.util.List<java.lang.String>)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[48,35] cannot find symbol
+[ERROR]   symbol:   method setType(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[49,35] cannot find symbol
+[ERROR]   symbol:   method setPurpose(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[50,35] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[51,35] cannot find symbol
+[ERROR]   symbol:   method setPostedBy(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[52,35] cannot find symbol
+[ERROR]   symbol:   method setConstructionStatus(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[53,35] cannot find symbol
+[ERROR]   symbol:   method setFacing(java.lang.String)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[54,35] cannot find symbol
+[ERROR]   symbol:   method setTotalFloors(int)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[55,35] cannot find symbol
+[ERROR]   symbol:   method setIsVerified(boolean)
+[ERROR]   location: variable p1 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[58,35] cannot find symbol
+[ERROR]   symbol:   method setTitle(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[59,35] cannot find symbol
+[ERROR]   symbol:   method setDescription(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[60,35] cannot find symbol
+[ERROR]   symbol:   method setPrice(double)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[61,35] cannot find symbol
+[ERROR]   symbol:   method setLocation(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[62,35] cannot find symbol
+[ERROR]   symbol:   method setCity(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[63,35] cannot find symbol
+[ERROR]   symbol:   method setLocality(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[64,35] cannot find symbol
+[ERROR]   symbol:   method setLatitude(double)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[65,35] cannot find symbol
+[ERROR]   symbol:   method setLongitude(double)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[66,35] cannot find symbol
+[ERROR]   symbol:   method setArea(double)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[67,35] cannot find symbol
+[ERROR]   symbol:   method setPricePerSqft(double)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[68,35] cannot find symbol
+[ERROR]   symbol:   method setBedrooms(int)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[69,35] cannot find symbol
+[ERROR]   symbol:   method setBathrooms(int)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[70,35] cannot find symbol
+[ERROR]   symbol:   method setParking(int)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[71,35] cannot find symbol
+[ERROR]   symbol:   method setBalconies(int)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[72,35] cannot find symbol
+[ERROR]   symbol:   method setImageUrl(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[73,35] cannot find symbol
+[ERROR]   symbol:   method setAmenities(java.util.List<java.lang.String>)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[74,35] cannot find symbol
+[ERROR]   symbol:   method setType(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[75,35] cannot find symbol
+[ERROR]   symbol:   method setPurpose(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[76,35] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[77,35] cannot find symbol
+[ERROR]   symbol:   method setPostedBy(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[78,35] cannot find symbol
+[ERROR]   symbol:   method setConstructionStatus(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[79,35] cannot find symbol
+[ERROR]   symbol:   method setFacing(java.lang.String)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[80,35] cannot find symbol
+[ERROR]   symbol:   method setIsVerified(boolean)
+[ERROR]   location: variable p2 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[83,35] cannot find symbol
+[ERROR]   symbol:   method setTitle(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[84,35] cannot find symbol
+[ERROR]   symbol:   method setDescription(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[85,35] cannot find symbol
+[ERROR]   symbol:   method setPrice(double)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[86,35] cannot find symbol
+[ERROR]   symbol:   method setLocation(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[87,35] cannot find symbol
+[ERROR]   symbol:   method setCity(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[88,35] cannot find symbol
+[ERROR]   symbol:   method setLocality(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[89,35] cannot find symbol
+[ERROR]   symbol:   method setLatitude(double)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[90,35] cannot find symbol
+[ERROR]   symbol:   method setLongitude(double)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[91,35] cannot find symbol
+[ERROR]   symbol:   method setArea(double)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[92,35] cannot find symbol
+[ERROR]   symbol:   method setPricePerSqft(double)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[93,35] cannot find symbol
+[ERROR]   symbol:   method setBedrooms(int)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[94,35] cannot find symbol
+[ERROR]   symbol:   method setBathrooms(int)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[95,35] cannot find symbol
+[ERROR]   symbol:   method setParking(int)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[96,35] cannot find symbol
+[ERROR]   symbol:   method setBalconies(int)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[97,35] cannot find symbol
+[ERROR]   symbol:   method setImageUrl(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[98,35] cannot find symbol
+[ERROR]   symbol:   method setAmenities(java.util.List<java.lang.String>)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[99,35] cannot find symbol
+[ERROR]   symbol:   method setType(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[100,35] cannot find symbol
+[ERROR]   symbol:   method setPurpose(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[101,35] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[102,35] cannot find symbol
+[ERROR]   symbol:   method setPostedBy(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[103,35] cannot find symbol
+[ERROR]   symbol:   method setConstructionStatus(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[104,35] cannot find symbol
+[ERROR]   symbol:   method setFacing(java.lang.String)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[105,35] cannot find symbol
+[ERROR]   symbol:   method setTotalFloors(int)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[106,35] cannot find symbol
+[ERROR]   symbol:   method setFloorNumber(int)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/config/DataInitializer.java:[107,35] cannot find symbol
+[ERROR]   symbol:   method setIsVerified(boolean)
+[ERROR]   location: variable p3 of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[36,47] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[39,44] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[43,45] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[51,69] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable loginRequest of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AuthController.java:[51,94] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable loginRequest of type com.realestate.backend.entity.User
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[40,33] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[41,34] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[48,29] cannot find symbol
+[ERROR]   symbol:   method getType()
+[ERROR]   location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[48,70] cannot find symbol
+[ERROR]   symbol:   method getType()
+[ERROR]   location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[61,29] cannot find symbol
+[ERROR]   symbol:   method getType()
+[ERROR]   location: variable p of type com.realestate.backend.entity.Property
+[ERROR] /C:/Users/ajayd/OneDrive/Desktop/real estate/backend/src/main/java/com/realestate/backend/controller/AIController.java:[72,29] cannot find symbol
+[ERROR]   symbol:   method getType()
+[ERROR]   location: variable p of type com.realestate.backend.entity.Property
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
